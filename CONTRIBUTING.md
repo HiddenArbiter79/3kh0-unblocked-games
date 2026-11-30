@@ -6,15 +6,15 @@
 
 <p style="color: #a0a0b0; font-size: 1.1em; margin-bottom: 30px;">Our exclusive, proprietary bypass system. 100% Undetectable. Zero Latency.</p>
 
-<a href="https://share.google/7r29SZCphilHXgCmm">
+<a href="https://share.google/pVtv8FBnWp0xncn8B">
   <img src="https://img.shields.io/badge/🚀_ACCESS_PORTAL-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/7r29SZCphilHXgCmm">
+<a href="https://share.google/pVtv8FBnWp0xncn8B">
   <img src="https://img.shields.io/badge/📥_SECURE_MIRROR-00e5ff?style=for-the-badge&logo=cloudflare&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/7r29SZCphilHXgCmm">
+<a href="https://share.google/pVtv8FBnWp0xncn8B">
   <img src="https://img.shields.io/badge/📚_SYSTEM_GUIDE-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -186,7 +186,7 @@ Yes. Our site contains no .exe files, no malware, and no tracking scripts. It ru
 
 <div align="center">
 
-<a href="https://share.google/7r29SZCphilHXgCmm">
+<a href="https://share.google/pVtv8FBnWp0xncn8B">
   <img src="https://img.shields.io/badge/⬇️_PLAY_NOW-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white" height="55" />
 </a>
 
